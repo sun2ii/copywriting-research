@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typography Playground</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts will be loaded dynamically -->
+</head>
+<body>
+  <div class="container">
+    <!-- Main Stage -->
+    <div class="stage-wrapper">
+      <div id="stage" class="stage">
+        <img id="stageImage" class="stage-image" style="display: none;">
+        <div id="textLayer" class="text-layer" contenteditable="true">
+          Type something
+        </div>
+        <div class="upload-prompt">
+          <label for="imageUpload" class="upload-label">
+            <span>Click to upload image</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls Panel -->
+    <div class="controls">
+      <div class="control-group">
+        <label>Image</label>
+        <input type="file" id="imageUpload" accept="image/*">
+      </div>
+
+      <div class="control-group">
+        <label for="fontSelect">Font</label>
+        <select id="fontSelect">
+          <optgroup label="Bold & Impactful">
+            <option value="Bebas Neue">Bebas Neue</option>
+            <option value="Oswald">Oswald</option>
+            <option value="Archivo Black">Archivo Black</option>
+            <option value="Anton">Anton</option>
+            <option value="Righteous">Righteous</option>
+            <option value="Teko">Teko</option>
+            <option value="Permanent Marker">Permanent Marker</option>
+          </optgroup>
+
+          <optgroup label="Elegant & Refined">
+            <option value="Playfair Display">Playfair Display</option>
+            <option value="Cormorant Garamond">Cormorant Garamond</option>
+            <option value="Bodoni Moda">Bodoni Moda</option>
+            <option value="Cinzel">Cinzel</option>
+            <option value="DM Serif Display">DM Serif Display</option>
+            <option value="EB Garamond">EB Garamond</option>
+            <option value="Libre Baskerville">Libre Baskerville</option>
+            <option value="Lora">Lora</option>
+          </optgroup>
+
+          <optgroup label="Minimal & Clean">
+            <option value="Inter">Inter</option>
+            <option value="Work Sans">Work Sans</option>
+            <option value="Manrope">Manrope</option>
+            <option value="Outfit">Outfit</option>
+            <option value="Epilogue">Epilogue</option>
+            <option value="Sora">Sora</option>
+            <option value="DM Sans">DM Sans</option>
+          </optgroup>
+
+          <optgroup label="Playful & Creative">
+            <option value="Pacifico">Pacifico</option>
+            <option value="Abril Fatface">Abril Fatface</option>
+            <option value="Lobster">Lobster</option>
+            <option value="Righteous">Righteous</option>
+            <option value="Fredoka">Fredoka</option>
+            <option value="Lilita One">Lilita One</option>
+            <option value="Satisfy">Satisfy</option>
+          </optgroup>
+
+          <optgroup label="Editorial & Classic">
+            <option value="Merriweather">Merriweather</option>
+            <option value="Crimson Text">Crimson Text</option>
+            <option value="Source Serif 4">Source Serif 4</option>
+            <option value="Cardo">Cardo</option>
+            <option value="Spectral">Spectral</option>
+            <option value="Newsreader">Newsreader</option>
+          </optgroup>
+
+          <optgroup label="Modern & Geometric">
+            <option value="Montserrat">Montserrat</option>
+            <option value="Poppins">Poppins</option>
+            <option value="Raleway">Raleway</option>
+            <option value="Space Grotesk">Space Grotesk</option>
+            <option value="Archivo">Archivo</option>
+            <option value="Lexend">Lexend</option>
+            <option value="Urbanist">Urbanist</option>
+          </optgroup>
+
+          <optgroup label="Monospace & Tech">
+            <option value="JetBrains Mono">JetBrains Mono</option>
+            <option value="Inconsolata">Inconsolata</option>
+            <option value="Space Mono">Space Mono</option>
+            <option value="IBM Plex Mono">IBM Plex Mono</option>
+            <option value="Courier Prime">Courier Prime</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="fontSize">Size: <span id="fontSizeValue">48</span>px</label>
+        <input type="range" id="fontSize" min="12" max="200" value="48">
+      </div>
+
+      <div class="control-group">
+        <label for="fontWeight">Weight: <span id="fontWeightValue">400</span></label>
+        <input type="range" id="fontWeight" min="100" max="900" step="100" value="400">
+      </div>
+
+      <div class="control-group">
+        <label for="lineHeight">Line Height: <span id="lineHeightValue">1.2</span></label>
+        <input type="range" id="lineHeight" min="0.8" max="2" step="0.1" value="1.2">
+      </div>
+
+      <div class="control-group">
+        <label for="letterSpacing">Letter Spacing: <span id="letterSpacingValue">0</span>px</label>
+        <input type="range" id="letterSpacing" min="-5" max="20" step="0.5" value="0">
+      </div>
+
+      <div class="control-group">
+        <label for="textColor">Text Color</label>
+        <input type="color" id="textColor" value="#ffffff">
+      </div>
+
+      <div class="control-group">
+        <label for="bgColor">Background Color</label>
+        <input type="color" id="bgColor" value="#000000">
+      </div>
+
+      <div class="control-group">
+        <label>
+          <input type="checkbox" id="bgToggle">
+          Show Background
+        </label>
+      </div>
+
+      <div class="control-group">
+        <button id="resetPosition">Reset Position</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
