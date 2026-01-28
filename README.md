@@ -2,6 +2,8 @@
 
 A visual font browser for exploring 1000+ typefaces from Google Fonts and other sources. Compare fonts side-by-side with live text preview.
 
+![Typography Research Tool Screenshot](fonts.png)
+
 ## Features
 
 - **1000+ Fonts** across 10 categories (Business, Elegant, Bold, Minimal, Creative, Futuristic, Classic, Playful, Coding, Decorative)
